@@ -1,6 +1,6 @@
 Schema for PostgresQl using Sequelize ORM
 
-![](https://dbdiagram.io/d/600e47e480d742080a37ad29)
+[[https://github.com/sebthtan/gymbnb/frontend/public/gymbnbschema.png|alt=schema]]
 
 ## `Users`
 | column name | data type | details               |
