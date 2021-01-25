@@ -13,9 +13,9 @@ Minimum Viable Product Feature List
 * Logged-in users can edit existing bookings
 * Logged-in users can see their current bookings on their profile page
 
-## 4. Spots search
-* All users can search for gyms by availability and location 
-* Gym locations will appear on Google Maps on search
+## 4. Listings
+* Gym listings will appear on Google Maps on search
+* All users can search for gym listings by availability and location 
 
 ## 5. Reviews
 * All users can see reviews for each gym
