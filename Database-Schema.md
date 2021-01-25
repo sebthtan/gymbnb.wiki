@@ -1,6 +1,5 @@
 Schema for PostgresQl using Sequelize ORM
 
-[[/gymbnb/images/gymbnbschema.PNG|schema]]
 [[https://github.com/sebthtan/gymbnb/blob/main/images/gymbnbschema.PNG]]
 
 ## `Users`
