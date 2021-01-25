@@ -26,6 +26,7 @@ Schema for PostgresQl using Sequelize ORM
 | description | text | not null |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
+* `userId` references `Users` table
 * Sequelize `belongsTo` `Users` association
 * Sequelize `hasMany` `Reviews` association
 * Sequelize `hasMany` `Photos` association
@@ -38,6 +39,7 @@ Schema for PostgresQl using Sequelize ORM
 | url | string | not null |
 | caption | text | not null | 
 | listingId | integer | not null, foreign key |
+* `listingId` references `Listings` table
 * Sequelize `belongsTo` `Listings` association
 
 ## `Bookings`
