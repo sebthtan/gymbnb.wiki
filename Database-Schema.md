@@ -52,7 +52,7 @@ Schema for PostgresQl using Sequelize ORM
 | stateId | integer | not null, foreign key |
 * `stateId` references `States` table
 * Sequelize `hasMany` `Listings` association
-* Sequelize `belongsTo` `Cities` association
+* Sequelize `belongsTo` `States` association
 
 ## `States`
 | column name | data type | details               |
