@@ -80,8 +80,8 @@ Schema for PostgresQl using Sequelize ORM
 | ----------- | --------- | --------------------- |
 | id | integer | not null, primary key |
 | isAvailable | boolean | not null, default true |
-| startDate | datetime | not null |
-| endDate | datetime | not null |
+| startDate | date | not null |
+| endDate | date | not null |
 | listingId | integer | not null, foreign key |
 | userId | integer | not null, foreign key |
 | createdAt | datetime | not null |
@@ -95,7 +95,7 @@ Schema for PostgresQl using Sequelize ORM
 | column name | data type | details               |
 | ----------- | --------- | --------------------- |
 | id | integer | not null, primary key |
-| listingId | text | not null, foreign key |
+| listingId | integer | not null, foreign key |
 | userId | integer | not null, foreign key |
 | starsRating | integer | not null, min 1, max 5 |
 | content | text | |
