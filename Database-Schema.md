@@ -35,6 +35,8 @@ Schema for PostgresQl using Sequelize ORM
 | address | string | not null |
 | cityId | integer | not null, foreign key |
 | hostId | integer | not null, foreign key |
+| title | string | not null |
+| pricePer | numeric | not null, precision: 6, scale: 2 |
 | description | text | not null |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
