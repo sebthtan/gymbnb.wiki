@@ -1,0 +1,77 @@
+Schema for PostgresQl using Sequelize ORM
+
+## `Users`
+| column name | data type | details               |
+| ----------- | --------- | --------------------- |
+| id          | integer    | not null, primary key |
+| firstName | string | not null |
+| lastName | string | not null|
+| username    | string    | not null, unique |
+| email       | string    | not null, unique |
+| hashedPassword | string | not null |
+| createdAt | datetime | not null |
+| updatedAt | datetime | not null |
+* unique constraint on `username`
+* unique constraint on `email`
+* Sequelize `hasMany` `Listings` association
+* Sequelize `hasMany` `Bookings` association
+* Sequelize `hasMany` `Reviews` association
+
+## `Listings`
+| column name | data type | details               |
+| ----------- | --------- | --------------------- |
+| id | integer | not null, primary key |
+| location | string | not null |
+| userId | integer | not null, foreign key |
+| description | text | not null |
+| createdAt | datetime | not null |
+| updatedAt | datetime | not null |
+* Sequelize `belongsTo` `Users` association
+* Sequelize `hasMany` `Reviews` association
+* Sequelize `hasMany` `Photos` association
+* Sequelize `hasMany` `Bookings` association
+
+## `Photos`
+| column name | data type | details               |
+| ----------- | --------- | --------------------- |
+| id | integer | not null, primary key |
+| url | string | not null |
+| caption | text | not null | 
+| listingId | integer | not null, foreign key |
+* Sequelize `belongsTo` `Listings` association
+
+## `Bookings`
+| column name | data type | details               |
+| ----------- | --------- | --------------------- |
+| id | integer | not null, primary key |
+| isAvailable | boolean | not null, default true |
+| startDate | datetime | not null |
+| endDate | datetime | not null |
+| listingId | integer | not null, foreign key |
+| userId | integer | not null, foreign key |
+| createdAt | datetime | not null |
+| updatedAt | datetime | not null |
+* `listingId` references `Listings` table
+* `userId` references `Users` table
+* unique index on `[]`
+* Sequelize `belongsTo` `Listings` association
+* Sequelize `belongsTo` `Users` association
+
+## `Reviews` 
+| column name | data type | details               |
+| ----------- | --------- | --------------------- |
+| id | integer | not null, primary key |
+| listingId | text | not null, foreign key |
+| userId | integer | not null, foreign key |
+| starsRating | integer | not null, min 1, max 5 |
+| content | text | |
+| createdAt | datetime | not null |
+| updatedAt | datetime | not null |
+* `listingId` references `Listings` table
+* `userId` references `Users` table
+* `content` can be null to allow users to add a star-rating without writing a review
+* unique index on `[listingId, userId]` 
+* Sequelize `belongsTo` `Listings` association
+* Sequelize `belongsTo` `Users` association
+
+
