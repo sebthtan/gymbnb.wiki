@@ -64,7 +64,6 @@ Schema for PostgresQl using Sequelize ORM
 | updatedAt | datetime | not null |
 * `listingId` references `Listings` table
 * `userId` references `Users` table
-* unique index on `[]`
 * Sequelize `belongsTo` `Listings` association
 * Sequelize `belongsTo` `Users` association
 
