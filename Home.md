@@ -4,4 +4,4 @@ GymBnB is an AirBnB clone that allows users to rent entire gyms and/or fitness f
 
 [Feature List](https://github.com/sebthtan/gymbnb/wiki/Feature-List)
 
-[Database Schema](https://github.com/sebthtan/gymbnb/wiki/Database-Schema
+[Database Schema](https://github.com/sebthtan/gymbnb/wiki/Database-Schema)
