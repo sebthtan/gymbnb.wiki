@@ -15,22 +15,22 @@ As an unauthorized user, I want to be able to log in to the website via a form s
 
 #### Acceptance Criteria
 1. Given that I'm a logged-out user and
-  * When I'm on the `/login` route
+    * When I'm on the `/login` route
     * Then I will see a login form with an e-mail/username password field and a "Log in" button to submit the form.
 2. Given that I'm a logged-out user and
-  * When I try to fill out the form with invalid e-mail/username - password combination
+    * When I try to fill out the form with invalid e-mail/username - password combination
     * Then I will see an error message that displays `The provided credentials were invalid.`
 3. Given that I'm a logged-out user and
-  * When I try to fill out the form with an e-mail/username that does not exist in the database
+    * When I try to fill out the form with an e-mail/username that does not exist in the database
     * Then I will see an error message that displays `The provided credentials were invalid.`
 4. Given that I'm a logged-out user and
-  * When I try to fill out the form and submit with a valid e-mail/username - password combination
+    * When I try to fill out the form and submit with a valid e-mail/username - password combination
     * Then I will be redirected to the homepage located at the `/` route
 5. Given that I'm a logged-in user and
-  * When I refresh the homepage located at the `/` route
+    * When I refresh the homepage located at the `/` route
     * Then I will remain logged in
 6. Given that I'm a logged-in user and
-  * When I navigate to the `/login` route
+    * When I navigate to the `/login` route
     * Then I will be redirected to the homepage located at the `/` route
 
 ## Sign-up
