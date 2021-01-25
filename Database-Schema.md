@@ -29,7 +29,7 @@ Schema for PostgresQl using Sequelize ORM
 ## `Listings`
 | column name | data type | details               |
 | ----------- | --------- | --------------------- |
-| id | integer | not null, primary key |
+| id          | integer    | not null, primary key |
 | address | string | not null |
 | cityId | integer | not null, foreign key |
 | hostId | integer | not null, foreign key |
@@ -44,7 +44,22 @@ Schema for PostgresQl using Sequelize ORM
 * Sequelize `hasMany` `Bookings` association
 * Sequelize `belongsTo` `Cities` association
 
-## `Cities
+## `Cities`
+| column name | data type | details               |
+| ----------- | --------- | --------------------- |
+| id          | integer    | not null, primary key |
+| name | string | not null |
+| stateId | integer | not null, foreign key |
+* `stateId` references `States` table
+* Sequelize `hasMany` `Listings` association
+* Sequelize `belongsTo` `Cities` association
+
+## `States`
+| column name | data type | details               |
+| ----------- | --------- | --------------------- |
+| id          | integer    | not null, primary key |
+| name | string | not null
+* Sequelize `hasMany` `Cities` association
 
 ## `Photos`
 | column name | data type | details               |
