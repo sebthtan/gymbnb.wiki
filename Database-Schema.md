@@ -31,15 +31,20 @@ Schema for PostgresQl using Sequelize ORM
 | ----------- | --------- | --------------------- |
 | id | integer | not null, primary key |
 | address | string | not null |
+| cityId | integer | not null, foreign key |
 | hostId | integer | not null, foreign key |
 | description | text | not null |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 * `hostId` references `Hosts` table
+* `cityId` references `Cities` table
 * Sequelize `belongsTo` `Hosts` association
 * Sequelize `hasMany` `Reviews` association
 * Sequelize `hasMany` `Photos` association
 * Sequelize `hasMany` `Bookings` association
+* Sequelize `belongsTo` `Cities` association
+
+## `Cities
 
 ## `Photos`
 | column name | data type | details               |
