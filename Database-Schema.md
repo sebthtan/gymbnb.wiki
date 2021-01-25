@@ -30,7 +30,7 @@ Schema for PostgresQl using Sequelize ORM
 | column name | data type | details               |
 | ----------- | --------- | --------------------- |
 | id | integer | not null, primary key |
-| location | string | not null |
+| address | string | not null |
 | hostId | integer | not null, foreign key |
 | description | text | not null |
 | createdAt | datetime | not null |
