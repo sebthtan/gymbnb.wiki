@@ -37,18 +37,18 @@ As an unauthorized user, I want to be able to log in to the website via a form s
 As an unauthorized user, I want to be able to create an account for the website via a sign-up form so that I can create bookings at certain gyms for my desired dates
 
 #### Questions
-* Will the user enter a username and an e-mail address to sign up?
-  * Users will sign up with both a username and an e-mail address
-* Will we confirm their password during sign up?
-  * Users will have to confirm their own password
-* What routes will we use during sign up?
-  * Users will be directed to sign-up form located at the `/register` route
-* Where should they be redirected to after sign up?
-  * Users will be directed to the homepage located at the `/` route
-* What happens if the user with the username or e-mail already exists?
-  * Display the message `[Username] / [E-mail] already exists.`
-* What happens if the user enters the wrong password confirmation?
-  *Display the message `Passwords do not match.`
+ * Will the user enter a username and an e-mail address to sign up?
+   * Users will sign up with both a username and an e-mail address
+ * Will we confirm their password during sign up?
+   * Users will have to confirm their own password
+ * What routes will we use during sign up?
+   * Users will be directed to sign-up form located at the `/register` route
+ * Where should they be redirected to after sign up?
+   * Users will be directed to the homepage located at the `/` route
+ * What happens if the user with the username or e-mail already exists?
+   * Display the message `[Username] / [E-mail] already exists.`
+ * What happens if the user enters the wrong password confirmation?
+   *Display the message `Passwords do not match.`
 
 #### Given that I'm a user who has not signed up yet and
 * When I'm on the /signup route
@@ -59,7 +59,7 @@ As an unauthorized user, I want to be able to create an account for the website 
   * When I try to fill out the form with a password shorter than 6 characters and press Enter or press the "Sign Up" button
   * Then at the top of the form, I will see a red message Password must be at least 6 characters long.
 * When I try to fill out the form with a valid email, username, and password and press Enter or press the "Sign Up" button
-  *Then I will be redirected to the homepage at the `/` route
+  * Then I will be redirected to the homepage at the `/` route
 * Given that I am a user that just signed up
 When I refresh the homepage at the `/` route
   * Then I will still be logged in
