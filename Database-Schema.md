@@ -13,21 +13,30 @@ Schema for PostgresQl using Sequelize ORM
 | updatedAt | datetime | not null |
 * unique constraint on `username`
 * unique constraint on `email`
-* Sequelize `hasMany` `Listings` association
 * Sequelize `hasMany` `Bookings` association
 * Sequelize `hasMany` `Reviews` association
+* Sequelize `hasOne` `Hosts` association
+
+## `Hosts`
+| column name | data type | details               |
+| ----------- | --------- | --------------------- |
+| id          | integer    | not null, primary key |
+| userId | integer | not null, foreign key |
+* `userId` references `Users` Table
+* Sequelize `hasMany` `Listings` association
+* Sequelize `hasOne` `Users` association
 
 ## `Listings`
 | column name | data type | details               |
 | ----------- | --------- | --------------------- |
 | id | integer | not null, primary key |
 | location | string | not null |
-| userId | integer | not null, foreign key |
+| hostId | integer | not null, foreign key |
 | description | text | not null |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
-* `userId` references `Users` table
-* Sequelize `belongsTo` `Users` association
+* `hostId` references `Hosts` table
+* Sequelize `belongsTo` `Hosts` association
 * Sequelize `hasMany` `Reviews` association
 * Sequelize `hasMany` `Photos` association
 * Sequelize `hasMany` `Bookings` association
